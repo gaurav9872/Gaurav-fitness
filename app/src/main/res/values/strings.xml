@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GA Runner</string>
+    <string name="brand_title">GA RUNNER</string>
+    <string name="brand_subtitle">Gaurav Agnihotri</string>
+    <string name="brand_tagline">PRECISION GPS RUNNING TRACKER</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_run">Track</string>
+    <string name="nav_nutrition">Nutrition</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Run Controls -->
+    <string name="action_start_run">START RUN</string>
+    <string name="action_pause">PAUSE</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_stop">STOP</string>
+    <string name="action_save_run">SAVE RUN</string>
+    <string name="action_discard_run">DISCARD</string>
+    <string name="action_cancel">CANCEL</string>
+    <string name="action_export_csv">Export CSV</string>
+    <string name="action_share_csv">Share CSV</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Metrics Labels -->
+    <string name="label_distance_km">DISTANCE (KM)</string>
+    <string name="label_duration">DURATION</string>
+    <string name="label_avg_pace">AVG PACE</string>
+    <string name="label_speed">SPEED</string>
+    <string name="label_calories">CALORIES</string>
+    <string name="label_daily_goal">DAILY GOAL</string>
+    <string name="label_personal_records">PERSONAL RECORDS</string>
+    <string name="label_achievements">ACHIEVEMENTS</string>
+    <string name="label_km_splits">KM SPLITS</string>
+
+    <!-- Notification -->
+    <string name="tracking_channel_name">Active Run GPS Tracking</string>
+    <string name="tracking_channel_desc">Shows live distance, time, and pace while running in the background</string>
+    <string name="tracking_notification_title">GA RUNNER • Active Run</string>
+    <string name="tracking_notification_paused">GA RUNNER • Run Paused</string>
+
+    <!-- Permissions -->
+    <string name="permission_location_title">Location Access Needed</string>
+    <string name="permission_location_rationale">GA Runner needs GPS location permission to measure accurate distance, speed, pace, and draw your live running route on the map. Your data stays 100% private on this device.</string>
+    <string name="permission_grant_button">ENABLE GPS ACCESS</string>
+    <string name="permission_open_settings">OPEN APP SETTINGS</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_ga_logo">GA Runner Logo</string>
+    <string name="cd_voice_toggle">Toggle 1 KM voice announcements</string>
+    <string name="cd_recenter_map">Recenter map on current GPS position</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_export_csv">Export running history as CSV</string>
+    <string name="cd_voice_assistant_fab">Open GA Voice Assistant</string>
+    <string name="cd_voice_mic">Start or stop voice listening</string>
+    <string name="cd_voice_mute">Mute or unmute voice assistant audio</string>
+    <string name="cd_voice_settings">Open voice assistant settings</string>
+
+    <!-- GA Voice Assistant -->
+    <string name="voice_assistant_title">GA VOICE ASSISTANT</string>
+    <string name="voice_assistant_subtitle">Hands-Free Hindi &amp; English Running Coach</string>
+    <string name="permission_mic_rationale">Microphone access lets GA Voice Assistant hear your hands-free Hindi and English commands to control runs, check live pace, and talk with your AI Coach.</string>
+    <string name="permission_bg_location_rationale">Background location allows GA Runner to keep accurate GPS tracking and spoken 500m / 1KM updates running smoothly even when your screen is turned off.</string>
+</resources>

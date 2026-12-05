@@ -1,0 +1,6 @@
+{
+  "name": "GA Runner",
+  "description": "GA RUNNER - Gaurav Agnihotri: Offline GPS running tracker with live OpenStreetMap route tracking, voice updates, stats, personal records, badges, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
